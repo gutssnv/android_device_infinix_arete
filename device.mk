@@ -338,7 +338,8 @@ PRODUCT_PACKAGES += \
 
 # Lineage-Specific Overlays
 PRODUCT_PACKAGES += \
-    ApertureOverlay
+    ApertureOverlay \
+    LineageSDKResTarget
 
 # Permissions
 PRODUCT_COPY_FILES += \
