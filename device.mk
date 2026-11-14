@@ -516,6 +516,9 @@ PRODUCT_FS_COMPRESSION := 1
 PRODUCT_PACKAGES += \
     android.hardware.vibrator-service.mediatek
 
+# VIPER4AndroidFX
+$(call inherit-product, packages/apps/ViPER4AndroidFX/config.mk)
+
 # VNDK
 PRODUCT_PACKAGES += \
     libbase_shim:64 \
